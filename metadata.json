@@ -1,0 +1,6 @@
+{
+  "name": "Snake Master 3D",
+  "description": "A modern 3D arcade Snake game featuring 10 unlockable snake skins, 5 game modes, 20 progressive levels, 5 thematic 3D arenas, procedural audio, and desktop & mobile controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
